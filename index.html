@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfoTech - Digital Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mobile-fix.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="Images\Nav Company Logo Name.png" alt="InfoTech Logo" class="logo-img">
+            </div>
+            <nav class="nav desktop-only">
+                <div class="nav-wrapper">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#about" class="nav-link">About Us</a></li>
+                        <li><a href="#services" class="nav-link">Our Services</a></li>
+                        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                        <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    </ul>
+                </div>
+            </nav>
+            <button class="quote-btn desktop-only">Get A Quote</button>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="mobile-nav-list">
+                <li><a href="#home" class="mobile-nav-link" onclick="closeMobileMenu()">Home</a></li>
+                <li><a href="#about" class="mobile-nav-link" onclick="closeMobileMenu()">About Us</a></li>
+                <li><a href="#services" class="mobile-nav-link" onclick="closeMobileMenu()">Our Services</a></li>
+                <li><a href="#pricing" class="mobile-nav-link" onclick="closeMobileMenu()">Pricing</a></li>
+                <li><a href="#faq" class="mobile-nav-link" onclick="closeMobileMenu()">FAQ</a></li>
+                <li><button class="mobile-quote-btn" onclick="closeMobileMenu()">Get A Quote</button></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="container">
+                <div class="left-section">
+                        <h1 class="hero-title">
+                            Your Resume <span class="highlight">Deserves A Yes</span> Let's Make It Happen
+                            <img src="Images/Underline.png" alt="underline" class="underline-img">
+                        </h1>
+                        <p class="hero-description">
+                            If Your Resume Isn't Getting Responses, It's Time For An Upgrade. Get An ATS-Optimized Resume Crafted By HR Experts To Help You Land More Interviews. Our Resumes Are Designed To Get Your Foot In The Door And Place Your Name At The Top Of The Shortlist.
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="resume-btn">RESUME PAKAGES</button>
+                            <button class="contact-btn">CONTACT US</button>
+                        </div>
+                </div>
+                <div class="right-section">
+                    <div class="hero-image">
+                        <img src="Images/Girl Image.png" alt="Resume Expert" class="hero-img">
+                        <div class="hero-cards">
+                            <div>
+                                <img src="Images/rating.png" alt="Rating" class="hero-card-1">
+                            </div>
+                            <div>
+                                <img src="Images\online resume created.png" alt="Online Resume Created" class="hero-card-2">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Get Section -->
+    <section class="what-you-get" id="services">
+        <div class="what-you-get-container">
+            <div class="section-header">
+                <button class="what-you-get-btn">What You Get</button>
+                <h2 class="section-title">You're not just another applicant and your resume shouldn't look like one</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="feature-card">
+                    <div class="card-image">
+                        <img src="Images/Card 1.png" alt="ATS Resume" class="feature-card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">A Resume That Passes ATS Filters</h3>
+                        <p class="card-description">
+                            Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection piles.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="card-image">
+                        <img src="Images/Card 2.png" alt="Cover Letter" class="feature-card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">A Cover Letter That Gets Read</h3>
+                        <p class="card-description">
+                           Stand out with a cover letter that speaks directly to the role and reflects your strengths.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="card-image">
+                        <img src="Images/Card 3.png" alt="LinkedIn Profile" class="feature-card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">A LinkedIn Profile That Works For You</h3>
+                        <p class="card-description">
+                            Attract the right eyes, start conversations, and show up in recruiter searches.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="card-image">
+                        <img src="Images/Card 4.png" alt="Interview Prep" class="feature-card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Interview Confidence</h3>
+                        <p class="card-description">
+                            Interview preperation with real HR professionals so you speak clearly,confidently, and convincingly.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuBtn = document.querySelector('.mobile-menu-btn');
+            mobileMenu.classList.toggle('active');
+            menuBtn.classList.toggle('active');
+        }
+
+        function closeMobileMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuBtn = document.querySelector('.mobile-menu-btn');
+            mobileMenu.classList.remove('active');
+            menuBtn.classList.remove('active');
+        }
+    </script>
+</body>
+</html>
